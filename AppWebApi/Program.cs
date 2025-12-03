@@ -35,7 +35,7 @@ builder.Services.AddJwtToken(builder.Configuration);
 builder.Services.AddDatabaseConnections(builder.Configuration);
 builder.Services.AddUserBasedDbContext();
 
-// adding verion info
+// adding version info
 builder.Services.AddVersionInfo();
 builder.Services.AddEnvironmentInfo();
 
